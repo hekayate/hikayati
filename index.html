@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>حكاياتي</title>
+  <meta name="description" content="قصص قصيرة بالعربي المصري، بتتقرا في دقايق.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3f0e8">
+
+  <link rel="manifest" href="manifest.json">
+
+  <!-- iOS -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="حكاياتي">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+
+  <header class="appbar" id="appbar">
+    <div class="appbar__row" id="appbarRow"></div>
+  </header>
+
+  <main class="view" id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="التنقل">
+    <a class="tab" href="#/" data-tab="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/>
+        <path d="M9.5 20.5v-6h5v6"/>
+      </svg>
+      <span>الرئيسية</span>
+    </a>
+    <a class="tab" href="#/sections" data-tab="sections">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 6.5h16M4 12h16M4 17.5h10"/>
+      </svg>
+      <span>الأقسام</span>
+    </a>
+    <a class="tab" href="#/saved" data-tab="saved">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 4.5h10a1.5 1.5 0 0 1 1.5 1.5v14L12 16l-6.5 4V6A1.5 1.5 0 0 1 7 4.5z"/>
+      </svg>
+      <span>المحفوظات</span>
+    </a>
+  </nav>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
